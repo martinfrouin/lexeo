@@ -69,8 +69,17 @@ struct HomeView: View {
             .onAppear { addFocused = true }
             .onChange(of: router.reviewWordID) { _, id in
                 guard let id else { return }
-                review = ReviewRequest(firstWordID: id)
                 router.reviewWordID = nil
+                guard showSettings else {
+                    review = ReviewRequest(firstWordID: id)
+                    return
+                }
+                showSettings = false
+                Task {
+                    // A full-screen cover can't be presented until the sheet has finished dismissing.
+                    try? await Task.sleep(for: .milliseconds(600))
+                    review = ReviewRequest(firstWordID: id)
+                }
             }
         }
     }
