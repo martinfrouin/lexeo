@@ -1,0 +1,36 @@
+name: Glane
+options:
+  bundleIdPrefix: com.martinfrouin
+  deploymentTarget:
+    iOS: "26.0"
+  developmentLanguage: fr
+packages:
+  FSRS:
+    url: https://github.com/open-spaced-repetition/swift-fsrs
+    from: 6.0.0
+targets:
+  Glane:
+    type: application
+    platform: iOS
+    sources: [Glane]
+    dependencies:
+      - package: FSRS
+    info:
+      path: Glane/Info.plist
+      properties:
+        CFBundleDisplayName: Glane
+        CFBundleDevelopmentRegion: fr
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSMicrophoneUsageDescription: Glane utilise le micro pour que tu dictes tes définitions.
+        NSSpeechRecognitionUsageDescription: Glane transcrit ta dictée en texte pour valider ta définition.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.martinfrouin.glane
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
