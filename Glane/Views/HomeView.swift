@@ -12,6 +12,7 @@ struct HomeView: View {
     @State private var newWord = ""
     @State private var review: ReviewRequest?
     @State private var showSettings = false
+    @State private var showPractice = false
     @FocusState private var addFocused: Bool
     private let router = Router.shared
 
@@ -35,6 +36,11 @@ struct HomeView: View {
                             .autocorrectionDisabled()
                             .submitLabel(.done)
                             .onSubmit(add)
+                    }
+                    Button {
+                        showPractice = true
+                    } label: {
+                        Label("S'entraîner sur des mots au hasard", systemImage: "shuffle")
                     }
                     if dueCount > 0 {
                         Button {
@@ -66,6 +72,7 @@ struct HomeView: View {
                 Button("Réglages", systemImage: "gearshape") { showSettings = true }
             }
             .sheet(isPresented: $showSettings) { SettingsView() }
+            .fullScreenCover(isPresented: $showPractice) { PracticeView() }
             .fullScreenCover(item: $review) { ReviewView(firstWordID: $0.firstWordID) }
             .onAppear { addFocused = true }
             .onChange(of: router.reviewWordID) { _, id in

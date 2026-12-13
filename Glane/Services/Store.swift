@@ -57,6 +57,16 @@ enum Store {
         return (try? context.fetch(descriptor)) ?? []
     }
 
+    static func masteredWords() -> [Word] {
+        (try? context.fetch(FetchDescriptor<Word>(predicate: #Predicate { $0.mastered }))) ?? []
+    }
+
+    static func add(_ word: Word) {
+        context.insert(word)
+        try? context.save()
+        NotificationService.reschedule()
+    }
+
     static func dueWords(now: Date = .now) -> [Word] {
         activeWords().filter { $0.due <= now }
     }
