@@ -27,13 +27,6 @@ struct SettingsView: View {
                 } footer: {
                     Text("Une notification par jour avec un mot à réviser : réponds directement dedans.")
                 }
-                Section {
-                    Button("Envoyer une notification de test") { NotificationService.sendTest() }
-                } footer: {
-                    Text(Grader.isAvailable
-                         ? "Elle arrive dans 5 secondes : verrouille le téléphone pour y répondre."
-                         : "Apple Intelligence n'est pas disponible : tu évalueras toi-même tes réponses.")
-                }
             }
             .navigationTitle("Réglages")
             .toolbar { Button("OK") { dismiss() } }

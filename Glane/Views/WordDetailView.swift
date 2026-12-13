@@ -17,6 +17,10 @@ struct WordDetailView: View {
             Section("Définition") {
                 TextField("Définition", text: $word.definition, axis: .vertical)
                     .lineLimit(3...12)
+                TextField("Exemple", text: $word.example, axis: .vertical)
+                    .lineLimit(1...6)
+                    .italic()
+                    .foregroundStyle(.secondary)
                 Button("Rechercher à nouveau", systemImage: "arrow.clockwise") {
                     Task { await Store.fetchDefinition(for: word) }
                 }
@@ -37,15 +41,19 @@ struct WordDetailView: View {
             if !word.reviews.isEmpty {
                 Section("Historique") {
                     ForEach(word.reviews.sorted { $0.date > $1.date }) { entry in
-                        VStack(alignment: .leading, spacing: 2) {
-                            HStack {
-                                Text("\(entry.grade.emoji) \(entry.grade.label)")
-                                Spacer()
-                                Text(entry.date, format: .dateTime.day().month())
-                                    .foregroundStyle(.secondary)
-                            }
-                            if let answer = entry.answer, !answer.isEmpty {
-                                Text(answer).font(.caption).foregroundStyle(.secondary)
+                        NavigationLink {
+                            ReviewEntryView(entry: entry)
+                        } label: {
+                            VStack(alignment: .leading, spacing: 2) {
+                                HStack {
+                                    Text("\(entry.grade.emoji) \(entry.grade.label)")
+                                    Spacer()
+                                    Text(entry.date, format: .dateTime.day().month())
+                                        .foregroundStyle(.secondary)
+                                }
+                                if let answer = entry.answer, !answer.isEmpty {
+                                    Text(answer).font(.caption).foregroundStyle(.secondary)
+                                }
                             }
                         }
                     }
@@ -63,7 +71,46 @@ struct WordDetailView: View {
         .navigationTitle(word.text)
         .navigationBarTitleDisplayMode(.inline)
         .sheet(isPresented: $showDictionary) { DictionaryView(term: word.text) }
+        .task {
+            if word.example.isEmpty && word.lookupDone { await Store.fetchExample(for: word) }
+        }
         .onDisappear { try? Store.context.save() }
+    }
+}
+
+struct ReviewEntryView: View {
+    let entry: ReviewEntry
+
+    var body: some View {
+        Form {
+            Section {
+                Text("\(entry.grade.emoji) \(entry.grade.label)").font(.title3.bold())
+                LabeledContent("Date") {
+                    Text(entry.date, format: .dateTime.day().month().year().hour().minute())
+                }
+                if let nextDue = entry.nextDue {
+                    LabeledContent("Révision suivante prévue") {
+                        Text(nextDue, format: .dateTime.day().month().year())
+                    }
+                }
+            }
+            Section("Ta réponse") {
+                Text(entry.answer?.isEmpty == false ? entry.answer! : "Pas de réponse.")
+            }
+            if let explanation = entry.explanation, !explanation.isEmpty {
+                Section("Explication") { Text(explanation) }
+            }
+            if let word = entry.word {
+                Section("Définition") {
+                    Text(word.definition.isEmpty ? "Aucune définition enregistrée." : word.definition)
+                    if !word.example.isEmpty {
+                        Text(word.example).italic().foregroundStyle(.secondary)
+                    }
+                }
+            }
+        }
+        .navigationTitle(entry.word?.text ?? "Révision")
+        .navigationBarTitleDisplayMode(.inline)
     }
 }
 

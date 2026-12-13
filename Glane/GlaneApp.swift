@@ -10,6 +10,7 @@ struct GlaneApp: App {
     var body: some Scene {
         WindowGroup {
             HomeView()
+                .background(KeyboardDismissal())
                 .task { await NotificationService.requestAuthorization() }
         }
         .modelContainer(Store.container)

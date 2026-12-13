@@ -59,6 +59,7 @@ struct HomeView: View {
                     }
                 }
             }
+            .scrollDismissesKeyboard(.immediately)
             .navigationTitle("Glane")
             .navigationDestination(for: Word.self) { WordDetailView(word: $0) }
             .toolbar {

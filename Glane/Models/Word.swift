@@ -43,6 +43,7 @@ final class Word {
     var id: UUID
     var text: String
     var definition: String
+    var example: String = ""
     var languageRaw: String
     var createdAt: Date
     var due: Date
@@ -86,13 +87,17 @@ final class Word {
 final class ReviewEntry {
     var date: Date
     var answer: String?
+    var explanation: String?
+    var nextDue: Date?
     var gradeRaw: String
     var logData: Data
     var word: Word?
 
-    init(date: Date, answer: String?, grade: Grade, log: ReviewLog) {
+    init(date: Date, answer: String?, explanation: String?, nextDue: Date, grade: Grade, log: ReviewLog) {
         self.date = date
         self.answer = answer
+        self.explanation = explanation
+        self.nextDue = nextDue
         gradeRaw = grade.rawValue
         logData = (try? JSONEncoder().encode(log)) ?? Data()
     }

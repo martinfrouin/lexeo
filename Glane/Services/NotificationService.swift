@@ -60,12 +60,6 @@ enum NotificationService {
         }
     }
 
-    static func sendTest() {
-        guard let word = Store.activeWords().first else { return }
-        let trigger = UNTimeIntervalNotificationTrigger(timeInterval: 5, repeats: false)
-        center.add(UNNotificationRequest(identifier: "test", content: question(for: word, body: "Réponds avec ta définition"), trigger: trigger))
-    }
-
     private static func question(for word: Word, body: String) -> UNMutableNotificationContent {
         let content = UNMutableNotificationContent()
         content.title = "\(word.text) ?"
@@ -93,7 +87,7 @@ enum NotificationService {
     private static func answer(_ text: String, for word: Word) async {
         do {
             let evaluation = try await Grader.evaluate(word: word, answer: text)
-            Scheduler.record(evaluation.grade, answer: text, for: word)
+            Scheduler.record(evaluation.grade, answer: text, explanation: evaluation.explanation, for: word)
             postResult(evaluation, for: word)
         } catch {
             word.pendingAnswer = text

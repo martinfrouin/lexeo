@@ -132,6 +132,9 @@ struct ReviewView: View {
         VStack(alignment: .leading, spacing: 6) {
             Text("Définition").font(.caption).foregroundStyle(.secondary)
             Text(word.definition.isEmpty ? "Aucune définition enregistrée." : word.definition)
+            if !word.example.isEmpty {
+                Text(word.example).italic().foregroundStyle(.secondary)
+            }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding()
@@ -185,7 +188,9 @@ struct ReviewView: View {
     private func finish(with grade: Grade) {
         guard let word else { return }
         let trimmed = answer.trimmingCharacters(in: .whitespacesAndNewlines)
-        Scheduler.record(grade, answer: trimmed.isEmpty ? nil : trimmed, for: word)
+        var explanation: String?
+        if case let .result(_, text) = phase { explanation = text }
+        Scheduler.record(grade, answer: trimmed.isEmpty ? nil : trimmed, explanation: explanation, for: word)
         reviewed += 1
         queue.removeFirst()
         prepare()

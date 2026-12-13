@@ -31,9 +31,17 @@ enum Store {
 
     static func fetchDefinition(for word: Word) async {
         word.lookupDone = false
-        let definition = await DefinitionService.lookup(word.text, language: word.language)
-        if let definition { word.definition = definition }
+        if let lookup = await DefinitionService.lookup(word.text, language: word.language) {
+            word.definition = lookup.definition
+            word.example = lookup.example ?? ""
+        }
         word.lookupDone = true
+        try? context.save()
+    }
+
+    static func fetchExample(for word: Word) async {
+        guard let example = await DefinitionService.lookup(word.text, language: word.language)?.example else { return }
+        word.example = example
         try? context.save()
     }
 
