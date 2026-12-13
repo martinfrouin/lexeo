@@ -1,360 +1,523 @@
-abscons
-abstrus
-accordance
-accort
-acquiescence
-acrimonieux
-admonition
-adulateur
-advenance
-advenir
-aheurter
-ahurir
-aimeur
-airain
-alacrité
-alentour
-amphitryon
-amuïr
-analecte
-anathème
-animadversion
-anonchali
-anonchalir
-anuité
-apagogie
-apert
-apertement
-apodose
-aporie
-aposter
-apparat
-arachnéen
-argutieusement
-artificieux
-athambie
-atlante
-attiédi
-azuréen
-bellement
-belles-lettres
-bellique
-bienveillamment
-blondoyer
-bocage
-bocager
-bouvier
-béer
-bénévolent
-cacochyme
-caligaresque
-caligineux
-cantilène
-caudataire
-celer
-chaloir
-chaumine
-choir
-clameur
-commisération
-concréter
-confin
-confins
-congru
-contempteur
-contemption
-coquebin
-coquecigrue
-cordouanier
-coruscant
-courroux
-courtaud
-crépusculaire
-crépusculin
-cynégète
-célère
-célèrement
-céruléen
-derechef
-diaphane
-difficultueux
-dilection
-dimidier
-dirimant
-dissension
-diurnal
-dolence
-dubitation
-duire
-décevance
-déchoir
-déconcert
-déduit
-déhiscence
-déhiscent
-déparer
-désobligeance
-désobligeant
-dévotieux
-efflorescence
-effusif
-empresser
-enfieller
-entéléchie
-esseuler
-estoc
-estocade
-euphuisme
-exultation
-facticité
-falaiseux
-fanfrelucheux
-fantasquement
-faquin
-feintise
-flexuosité
-flouer
-fluer
-forgerie
-foucade
-fourrier
-frimas
-froidure
-fuligineux
-féminaire
-gausserie
-girovague
-glèbe
-grand-peur
-griseur
-gyrovague
-heur
-hispide
-hiémal
-hourvari
-huis
-ilote
-imbelle
-immarcescible
-immoler
-immémoré
-impatroniser
-impavidement
-impécuniosité
-impéritie
-inamissible
-inattingible
-incivil
-inclément
-incomestible
-inconsutile
-incontinent
-incréé
-incurie
-incurieux
-indolent
-inexaucé
-inexercé
-inexhaustible
-infortune
-infrangible
-inobédient
-inouïr
-insomnieux
-interlope
-invigorant
-invigorer
-inébriant
-inébrier
-jaculatoire
-jais
-jocrisserie
-juché
-laideronne
-langueur
-languide
-larron
-laudateur
-laudatif
-laudativement
-lavandière
-ligneux
-logorrhée
-lointainement
-loisible
-longanimité
-lopin
-lésineur
-machiavéliquement
-maint
-malandrin
-malgracieusement
-malgracieux
-malivole
-malévole
-malévolent
-maritorne
-marri
-matutinal
-melliflue
-mercuriale
-messeoir
-mignardise
-mithridatisme
-moindrement
-monder
-mouvoir
-multitudineux
-muser
-myrte
-myrteux
-médianoche
-méfaire
-ménestrel
-méshui
-nimbe
-nitre
-noise
-nonchalance
-nonchaloir
-nonnain
-nonobstant
-nonpareil
-nébuleux
-oaristys
-obduration
-objurgation
-obligeance
-obligeant
-obombrer
-obédient
-occire
-oiseleur
-onérer
-opulemment
-osculaire
-oublieusement
-panerée
-papelardise
-par-devers
-paralipomènes
-parangon
-pastoure
-pastourelle
-paître
-physionomiste
-poindre
-poncif
-potentat
-pourfendre
-preux
-priapée
-profus
-prostibulaire
-protée
-proéminer
-prévarication
-psithurisme
-psittacisme
-pugnace
-pulvérulence
-pusillanime
-pâmer
-pâtiment
-pérennel
-périculeux
-périphrase
-péroraison
-pétrarquisant
-quantième
-quiétude
-ratiocination
-recru
-ressaut
-rhétoriqueur
-récalcitrer
-rédhibitoire
-réfulgent
-répudiatoire
-résipiscence
-salacité
-saphisme
-sardanapalesque
-sardanapalisme
-semblance
-sente
-seoir
-septentrion
-servilité
-sibilement
-sicaire
-simagrée
-smaragdin
-socque
-sodalité
-solipsisme
-songerie
-sourcilleux
-sourdre
-spleenétique
-spondée
-sportule
-stagnance
-stupre
-superfétatoire
-surréalisant
-surréel
-sylvain
-sylvestre
-sylvie
-synesthésie
-sélène
-sélénien
-sélénite
-séraphique
-taciturne
-tancer
-thurifère
-thuriféraire
-thyrsifère
-tintinnabulement
-tolle
-tourbe
-translucider
-tréfonds
-trémuler
-trépas
-turquin
-tétin
-valédiction
-valétudinaire
-varicolore
-vastitude
-vaticination
-vergogne
-vergogner
-vergogneux
-vermisseau
-vespertin
-vespéral
-viateur
-vibratile
-vicinal
-vilipendable
-vitupérer
-vulpin
-vénuste
-vénusté
-vérécondie
-vérécondieux
-échevelé
-égrotant
-égrotante
-émacié
-émasculer
-énamourement
-épigone
-éployer
-équanimité
-érubescent
-œillader
+1	abject
+1	abjection
+1	abonder
+1	abrutir
+1	acuité
+1	adjoindre
+1	affleurer
+1	aigre
+1	aliéner
+1	allégresse
+1	allouer
+1	altérer
+1	aléatoire
+1	amonceler
+1	appréhender
+1	ardent
+1	arpenter
+1	aspérité
+1	assaillir
+1	asservir
+1	assouvir
+1	assujettir
+1	attiser
+1	austérité
+1	avachir
+1	balbutier
+1	bassesse
+1	blafard
+1	blême
+1	bredouiller
+1	bénin
+1	bénéfique
+1	cantonner
+1	chimérique
+1	choir
+1	choyer
+1	châtier
+1	circonspection
+1	clément
+1	concilier
+1	concéder
+1	consumer
+1	contenance
+1	craintif
+1	crouler
+1	damner
+1	devancer
+1	dédaigner
+1	délectation
+1	démordre
+1	dénégation
+1	désavouer
+1	désuet
+1	détromper
+1	dévaster
+1	embusquer
+1	empirer
+1	empreint
+1	enivrer
+1	enliser
+1	entêter
+1	exhiber
+1	exhorter
+1	expier
+1	exquis
+1	extravagance
+1	famélique
+1	farouche
+1	feindre
+1	flairer
+1	flasque
+1	flétrir
+1	fluet
+1	fourmiller
+1	frivole
+1	frénétique
+1	fugace
+1	fulminer
+1	furtif
+1	férocité
+1	fétide
+1	geindre
+1	glaner
+1	guilleret
+1	hardiesse
+1	haineux
+1	harceler
+1	hilare
+1	hirsute
+1	houspiller
+1	hétéroclite
+1	illusoire
+1	imbiber
+1	impérieux
+1	inadmissible
+1	inculquer
+1	indicible
+1	indulgence
+1	inepte
+1	inexorable
+1	ingurgiter
+1	injonction
+1	innommable
+1	insidieux
+1	insinuer
+1	insipide
+1	intarissable
+1	intempestif
+1	intenable
+1	intransigeance
+1	intrépide
+1	inébranlable
+1	inéluctable
+1	irrémédiable
+1	jauger
+1	jovial
+1	lacérer
+1	langoureux
+1	liesse
+1	loquace
+1	lésiner
+1	magistral
+1	magnanime
+1	malsain
+1	maugréer
+1	morne
+1	mortifier
+1	mutisme
+1	narquois
+1	notoire
+1	nuire
+1	obtempérer
+1	obtus
+1	occulte
+1	offusquer
+1	omettre
+1	onctueux
+1	opiniâtre
+1	opulence
+1	opulent
+1	ostentation
+1	pantois
+1	parfaire
+1	peiner
+1	perceptible
+1	pitance
+1	piteux
+1	piètre
+1	placidité
+1	plaintif
+1	plénitude
+1	pulluler
+1	prestance
+1	prouesse
+1	proéminent
+1	précautionneux
+1	prétexter
+1	quêter
+1	rageur
+1	rauque
+1	ravaler
+1	rebuter
+1	receler
+1	rehausser
+1	reléguer
+1	renchérir
+1	renier
+1	resplendir
+1	rudesse
+1	ruisseler
+1	réitérer
+1	réprimer
+1	répugnance
+1	rêvasser
+1	saccager
+1	salutaire
+1	scrupuleux
+1	scruter
+1	sentencieux
+1	sillonner
+1	somnolence
+1	soupeser
+1	strident
+1	stupéfier
+1	subtiliser
+1	subversif
+1	succomber
+1	suinter
+1	supputer
+1	surplomber
+1	susciter
+1	séculaire
+1	taciturne
+1	tarir
+1	teigneux
+1	terrasser
+1	tiquer
+1	tumultueux
+1	tâtonner
+1	téméraire
+1	vaciller
+1	vaillance
+1	vindicatif
+1	vorace
+1	vouer
+1	vraisemblance
+1	végéter
+1	véhément
+1	vétuste
+1	éluder
+1	épars
+1	épisodique
+1	érafler
+1	ériger
+1	éventualité
+1	éloquence
+2	abhorrer
+2	abjurer
+2	acculer
+2	acerbe
+2	adjurer
+2	affabilité
+2	affable
+2	affermir
+2	affliction
+2	affubler
+2	aigrir
+2	aiguillonner
+2	allécher
+2	allégorique
+2	alléguer
+2	altier
+2	amenuiser
+2	amoral
+2	anachronique
+2	annihiler
+2	anodin
+2	apathique
+2	appesantir
+2	apposer
+2	ascétique
+2	assagir
+2	assertion
+2	avilir
+2	aviver
+2	babiller
+2	belliqueux
+2	besogneux
+2	bienséance
+2	bougon
+2	bougonner
+2	briguer
+2	candide
+2	casanier
+2	chanceler
+2	chapitrer
+2	chicaner
+2	circonspect
+2	circonvenir
+2	cocasse
+2	cogiter
+2	complaire
+2	concupiscence
+2	condescendance
+2	connivence
+2	célérité
+2	despotique
+2	diligent
+2	disparate
+2	débonnaire
+2	décamper
+2	déchéance
+2	déconsidérer
+2	décrépitude
+2	dédire
+2	délectable
+2	dénigrer
+2	déroger
+2	déférent
+2	emphatique
+2	exaction
+2	exsangue
+2	exécrer
+2	factice
+2	facétieux
+2	fastueux
+2	flouer
+2	fomenter
+2	fortuit
+2	frugal
+2	fruste
+2	grandiloquent
+2	grivois
+2	haranguer
+2	immémorial
+2	importun
+2	impétueux
+2	inclination
+2	inconciliable
+2	inconséquent
+2	inconvenance
+2	indigence
+2	indolence
+2	indéfectible
+2	inlassable
+2	insatiable
+2	insondable
+2	intangible
+2	intelligible
+2	intimer
+2	inénarrable
+2	irascible
+2	lascif
+2	licencieux
+2	lourdaud
+2	magnificence
+2	malhabile
+2	malignité
+2	malingre
+2	manigance
+2	minauder
+2	méritoire
+2	narguer
+2	narrer
+2	obséquieux
+2	obédience
+2	omnipotent
+2	onction
+2	ostensible
+2	outrager
+2	parachever
+2	partialité
+2	pataud
+2	perfide
+2	pernicieux
+2	persifler
+2	placide
+2	pontifier
+2	pourfendre
+2	prosaïque
+2	présomption
+2	pédantisme
+2	péremptoire
+2	quintessence
+2	quérir
+2	rabougrir
+2	ragaillardir
+2	recouvrer
+2	refréner
+2	remâcher
+2	renâcler
+2	retors
+2	récrimination
+2	récuser
+2	réfractaire
+2	régenter
+2	réminiscence
+2	réprobateur
+2	réprouver
+2	répudier
+2	rétif
+2	sagacité
+2	salace
+2	salvateur
+2	saumâtre
+2	secourable
+2	servilité
+2	singer
+2	solennité
+2	somnoler
+2	souffreteux
+2	sourcilleux
+2	soutirer
+2	spéculatif
+2	stagner
+2	stoïcisme
+2	subodorer
+2	supplanter
+2	surnager
+2	tacite
+2	tenailler
+2	toiser
+2	tonitruer
+2	truculent
+2	velléité
+2	ventripotent
+2	volubile
+2	véhémence
+2	âpre
+2	ébaucher
+2	échafauder
+2	édicter
+2	égrener
+2	épistolaire
+2	éructer
+2	évanescent
+3	abdication
+3	abominer
+3	abêtir
+3	alanguir
+3	allègre
+3	ameuter
+3	ankyloser
+3	aphorisme
+3	arguer
+3	atavisme
+3	atone
+3	attentisme
+3	badin
+3	blêmir
+3	bombance
+3	bonasse
+3	broncher
+3	capiteux
+3	ceindre
+3	chevroter
+3	claudication
+3	commisération
+3	commuer
+3	condescendre
+3	contrevenir
+3	convoler
+3	daigner
+3	dissemblable
+3	docte
+3	dogmatique
+3	doucereux
+3	déchoir
+3	déparer
+3	dévoyer
+3	endémique
+3	enhardir
+3	enjoindre
+3	ennoblir
+3	enorgueillir
+3	ergoter
+3	erratique
+3	fallacieux
+3	falot
+3	faste
+3	fourbir
+3	fragrance
+3	fustiger
+3	goguenard
+3	gouailleur
+3	gourmander
+3	grever
+3	hébétude
+3	héler
+3	idoine
+3	impartir
+3	impondérable
+3	impénitent
+3	indocile
+3	indolent
+3	ineffable
+3	ingénuité
+3	instigation
+3	instiller
+3	intercéder
+3	jactance
+3	laconique
+3	lambiner
+3	louanger
+3	louvoyer
+3	lubricité
+3	mansuétude
+3	mièvre
+3	nantir
+3	obséquiosité
+3	oiseux
+3	ondoyer
+3	opalescent
+3	ostracisme
+3	outrecuidance
+3	patent
+3	patibulaire
+3	perclus
+3	plébéien
+3	poindre
+3	pressurer
+3	preux
+3	primesautier
+3	prolixe
+3	prostration
+3	préfiguration
+3	pérégrination
+3	rabibocher
+3	rabrouer
+3	rapacité
+3	rasséréner
+3	rebattre
+3	rectitude
+3	regimber
+3	repaître
+3	revêche
+3	roublard
+3	rudoyer
+3	révérer
+3	sagace
+3	sardonique
+3	schisme
+3	sempiternel
+3	seriner
+3	sibyllin
+3	simiesque
+3	sophisme
+3	sourdre
+3	sporadique
+3	suavité
+3	syllogisme
+3	séditieux
+3	tarabuster
+3	turpitude
+3	tutélaire
+3	veule
+3	vicissitude
+3	vilipender
+3	vivoter
+3	échoir
+3	épancher
+3	étioler
+3	étriller

@@ -20,12 +20,12 @@ struct SettingsView: View {
         NavigationStack {
             Form {
                 Section {
-                    Toggle("Rappels de révision", isOn: $notificationsEnabled)
+                    Toggle("Notifications", isOn: $notificationsEnabled)
                     if notificationsEnabled {
-                        DatePicker("Heure", selection: reminderTime, displayedComponents: .hourAndMinute)
+                        DatePicker("Heure des révisions", selection: reminderTime, displayedComponents: .hourAndMinute)
                     }
                 } footer: {
-                    Text("Une notification par jour avec un mot à réviser : réponds directement dedans.")
+                    Text("Les jours où un mot est à revoir, une notification te le propose à l'heure choisie : réponds directement dedans. Le lendemain d'un entraînement, un rappel t'invite à continuer.")
                 }
             }
             .navigationTitle("Réglages")

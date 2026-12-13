@@ -1,619 +1,574 @@
-abate
-aberration
-abhor
-abide
-abject
-abrasive
-abridge
-abrupt
-abscond
-absolve
-abstain
-abundant
-accolade
-accomplice
-accrue
-acquiesce
-acrid
-acumen
-adamant
-adept
-adhere
-admonish
-adorn
-adroit
-adversary
-aesthetic
-affable
-affluent
-aftermath
-aghast
-ailment
-akin
-alacrity
-allay
-allege
-alleviate
-allude
-aloof
-altruistic
-amass
-ambiguous
-ambivalent
-amenable
-amiable
-amicable
-amity
-amorphous
-animosity
-anomaly
-antagonize
-antidote
-apathy
-appease
-apprehensive
-aptitude
-arbitrary
-arcane
-ardent
-arduous
-arid
-ascertain
-assail
-assiduous
-astute
-atone
-audacious
-augment
-austere
-avarice
-aversion
-avid
-awry
-baffle
-balk
-banal
-banish
-beckon
-befuddle
-begrudge
-beguile
-belie
-belittle
-bellicose
-benevolent
-benign
-bequeath
-berate
-bereft
-beseech
-bewilder
-bicker
-bigot
-blatant
-bleak
-blemish
-blithe
-blunder
-boisterous
-bolster
-bombastic
-boorish
-brash
-brazen
-brevity
-brusque
-bucolic
-burgeon
-buttress
-cajole
-callous
-candid
-capricious
-captivate
-cardinal
-careen
-castigate
-catalyst
-caustic
-cavalier
-censure
-chagrin
-chaste
-chide
-chivalrous
-churlish
-circumspect
-clandestine
-clemency
-coerce
-cogent
-cohesive
-collude
-complacent
-concise
-concoct
-condone
-conducive
-confound
-congenial
-conjecture
-conscientious
-contempt
-contend
-contentious
-contrite
-conundrum
-convene
-convoluted
-copious
-cordial
-corroborate
-cower
-coy
-credulous
-cringe
-cryptic
-culminate
-culpable
-cumbersome
-cunning
-curt
-cynical
-daunting
-dearth
-debacle
-debase
-debilitate
-decrepit
-deem
-defer
-deference
-deft
-defunct
-delude
-deluge
-demeanor
-demure
-denounce
-deplete
-deplore
-derelict
-deride
-desolate
-despondent
-destitute
-devious
-devoid
-devout
-dexterous
-diffident
-digress
-dilapidated
-diligent
-dire
-disarray
-discern
-disclose
-discord
-discreet
-disdain
-disgruntled
-dismay
-disparage
-disparity
-dispel
-disperse
-dissent
-dissuade
-distraught
-diverge
-docile
-dogged
-dormant
-dour
-dubious
-dwindle
-earnest
-ebb
-eccentric
-eclectic
-edify
-efface
-elated
-elicit
-elude
-elusive
-embellish
-embezzle
-embroil
-emulate
-encroach
-endearing
-endeavor
-enervate
-engender
-engross
-enigma
-enmity
-ensue
-entail
-enthrall
-entice
-entrench
-enunciate
-ephemeral
-equanimity
-eradicate
-erudite
-eschew
-esoteric
-estranged
-evanescent
-exacerbate
-exalt
-exasperate
-exemplary
-exhort
-exonerate
-expedient
-expedite
-exquisite
-extol
-extravagant
-exuberant
-fabricate
-facetious
-facile
-fallacy
-fallible
-falter
-fastidious
-fathom
-feasible
-feign
-fervent
-fickle
-fidget
-flabbergasted
-flagrant
-flaunt
-fledgling
-fleeting
-flimsy
-flinch
-flippant
-foible
-foment
-foolhardy
-forage
-forbearance
-forfeit
-forlorn
-forsake
-fortitude
-fraught
-frivolous
-frugal
-furtive
-futile
-gaffe
-gallant
-garish
-garrulous
-gaudy
-gaunt
-genial
-ghastly
-glib
-gloat
-goad
-gratify
-gregarious
-grievance
-gruesome
-guile
-gullible
-haggard
-haggle
-haphazard
-harangue
-harbinger
-hardy
-haughty
-hazy
-heed
-heinous
-hinder
-hoard
-hone
-hubris
-hypocrisy
-idyllic
-ignominious
-illicit
-impartial
-impeccable
-impede
-imperative
-impervious
-impetuous
-impudent
-impulsive
-inane
-incessant
-incite
-inclement
-incoherent
-incongruous
-incumbent
-indifferent
-indigent
-indignant
-indolent
-indulge
-inept
-inert
-infer
-ingenious
-ingrained
-innate
-innocuous
-insidious
-insinuate
-insipid
-insolent
-instigate
-insular
-intrepid
-intricate
-intrinsic
-inundate
-irk
-jeer
-jeopardize
-jubilant
-judicious
-juxtapose
-kindle
-knack
-laborious
-lackluster
-laconic
-lament
-languid
-lax
-lenient
-levity
-listless
-lofty
-loquacious
-lucid
-lucrative
-ludicrous
-lull
-lurid
-malevolent
-malice
-malleable
-mar
-meager
-meander
-meddle
-mediocre
-meticulous
-mirth
-misgiving
-mitigate
-mollify
-morose
-murky
-muster
-nascent
-nebulous
-negligent
-nimble
-nonchalant
-noxious
-obdurate
-oblivious
-obnoxious
-obscure
-obsequious
-obsolete
-obstinate
-obtuse
-ominous
-onerous
-opaque
-ostensible
-ostentatious
-ostracize
-overt
-pacify
-painstaking
-palatable
-pallid
-paltry
-paragon
-paramount
-pariah
-parody
-parsimonious
-paucity
-pedantic
-peevish
-pensive
-perceptive
-peremptory
-perfunctory
-perplex
-persevere
-pertinent
-peruse
-pervasive
-petulant
-philanthropy
-pious
-pithy
-placate
-placid
-plausible
-plunder
-poignant
-pompous
-portly
-pragmatic
-preclude
-precocious
-prerogative
-pristine
-proclivity
-prodigal
-prodigious
-profane
-proficient
-profound
-profuse
-prolific
-propensity
-prosaic
-protract
-proximity
-prudent
-pseudonym
-pugnacious
-pungent
-qualm
-quandary
-quell
-querulous
-rampant
-rancid
-rancor
-raucous
-ravenous
-rebuke
-recalcitrant
-recant
-rectify
-redundant
-refute
-rejuvenate
-relinquish
-renounce
-reprimand
-reprisal
-reproach
-repudiate
-repugnant
-resolute
-restive
-reticent
-revere
-revoke
-rigorous
-rudimentary
-ruse
-ruthless
-sagacious
-salient
-sardonic
-scant
-scathing
-scrupulous
-scrutinize
-secluded
-sedentary
-seethe
-servile
-sheer
-shrewd
-shrill
-sly
-smother
-snag
-sneer
-solace
-solemn
-somber
-sombre
-sordid
-spurious
-spurn
-squalid
-squander
-staunch
-stifle
-stingy
-stoic
-strenuous
-stringent
-stupor
-subdue
-sublime
-subside
-subtle
-succinct
-sullen
-superfluous
-supple
-surly
-surmise
-surpass
-surreptitious
-susceptible
-sycophant
-tacit
-taciturn
-tactful
-tainted
-tame
-tantalize
-tardy
-tenacious
-tentative
-tenuous
-terse
-thrifty
-thwart
-tirade
-torpid
-transient
-trepidation
-truculent
-ubiquitous
-unabashed
-uncanny
-unkempt
-unruly
-unscathed
-unwieldy
-upbraid
-usurp
-vacillate
-valiant
-vehement
-venerable
-verbose
-vex
-vicarious
-vigilant
-vindicate
-vindictive
-virulent
-vivacious
-volatile
-voracious
-wane
-wary
-whimsical
-wholesome
-wilt
-wily
-wince
-wistful
-wither
-wobble
-wretched
-zealous
+1	afford
+1	alike
+1	amongst
+1	apply
+1	assume
+1	attend
+1	awake
+1	awhile
+1	bake
+1	barely
+1	beast
+1	bend
+1	betray
+1	beyond
+1	bitter
+1	blank
+1	bleed
+1	bold
+1	bolt
+1	bout
+1	bucket
+1	cease
+1	chop
+1	claim
+1	clever
+1	climb
+1	clue
+1	coast
+1	comfort
+1	complaint
+1	confess
+1	conscience
+1	cough
+1	counsel
+1	coward
+1	crack
+1	curious
+1	curse
+1	custody
+1	dawn
+1	deeply
+1	delay
+1	demand
+1	deny
+1	depend
+1	deposit
+1	desperate
+1	dizzy
+1	dough
+1	dreadful
+1	embrace
+1	enforcement
+1	envelope
+1	extend
+1	fail
+1	failure
+1	faithful
+1	fake
+1	familiar
+1	fetch
+1	fist
+1	flag
+1	float
+1	footsteps
+1	forbid
+1	fork
+1	forth
+1	frighten
+1	gently
+1	genuine
+1	grateful
+1	grave
+1	guarantee
+1	guidance
+1	habit
+1	haircut
+1	halfway
+1	hallway
+1	heal
+1	helpless
+1	herd
+1	highly
+1	homeless
+1	hostile
+1	humble
+1	hunch
+1	hunt
+1	hustle
+1	impress
+1	improve
+1	inappropriate
+1	insist
+1	involve
+1	jerk
+1	junk
+1	jury
+1	ladder
+1	lawn
+1	legitimate
+1	length
+1	loss
+1	loyalty
+1	maid
+1	maintain
+1	manage
+1	meal
+1	mill
+1	minor
+1	mortal
+1	naive
+1	nasty
+1	neighbor
+1	nonsense
+1	oath
+1	opinion
+1	pale
+1	particular
+1	path
+1	pose
+1	pound
+1	pray
+1	prefer
+1	prepare
+1	previous
+1	proposal
+1	purpose
+1	raid
+1	rally
+1	rear
+1	regard
+1	regret
+1	rent
+1	resist
+1	retirement
+1	rise
+1	roof
+1	rude
+1	savage
+1	screw
+1	selfish
+1	sheet
+1	shell
+1	shield
+1	shout
+1	shove
+1	slight
+1	someday
+1	somehow
+1	spare
+1	spin
+1	spread
+1	stare
+1	strength
+1	sudden
+1	supply
+1	sweep
+1	swing
+1	tail
+1	tender
+1	thin
+1	throat
+1	throughout
+1	tide
+1	tire
+1	tongue
+1	toss
+1	trace
+1	trail
+1	trap
+1	treasure
+1	trial
+1	tuck
+1	unlike
+1	valuable
+1	warrant
+1	wealth
+1	weed
+1	widow
+1	wipe
+1	worthless
+1	wound
+2	accord
+2	aching
+2	admiration
+2	agony
+2	alongside
+2	alter
+2	amazed
+2	ambition
+2	amused
+2	apiece
+2	assign
+2	backbone
+2	bark
+2	beggar
+2	bias
+2	bitten
+2	bleach
+2	bloke
+2	brag
+2	bribe
+2	buckle
+2	bulletin
+2	bump
+2	canteen
+2	catchy
+2	chalk
+2	chant
+2	checkup
+2	chilly
+2	chum
+2	cinch
+2	clip
+2	closure
+2	collapse
+2	competent
+2	conceal
+2	conceive
+2	condemn
+2	consecutive
+2	consolation
+2	consult
+2	contain
+2	corny
+2	crank
+2	crate
+2	credible
+2	crucial
+2	cuff
+2	curve
+2	decree
+2	defect
+2	deliberate
+2	delusion
+2	denial
+2	descent
+2	dilemma
+2	dire
+2	discount
+2	disposal
+2	disregard
+2	distract
+2	doubtful
+2	downright
+2	enjoyable
+2	excess
+2	exile
+2	extract
+2	eyesight
+2	farce
+2	fiasco
+2	flap
+2	formality
+2	fudge
+2	fumes
+2	furious
+2	furnace
+2	gaze
+2	glance
+2	glimpse
+2	glitch
+2	glow
+2	greasy
+2	greed
+2	grin
+2	groceries
+2	grumpy
+2	hassle
+2	heap
+2	hesitation
+2	honk
+2	huddle
+2	humiliate
+2	impulsive
+2	inconvenient
+2	inevitable
+2	infamous
+2	ingredient
+2	inmate
+2	inquire
+2	insensitive
+2	invincible
+2	irrational
+2	irresponsible
+2	itchy
+2	knob
+2	lace
+2	lair
+2	leaf
+2	lest
+2	liability
+2	litter
+2	loathe
+2	loft
+2	lure
+2	mainly
+2	marrow
+2	mentor
+2	modest
+2	mutt
+2	muzzle
+2	nausea
+2	notorious
+2	numerous
+2	obscure
+2	ordeal
+2	outrage
+2	outrun
+2	overly
+2	paste
+2	patron
+2	peek
+2	petition
+2	pitiful
+2	posture
+2	premature
+2	prone
+2	quake
+2	raging
+2	rake
+2	rattle
+2	reap
+2	reef
+2	regain
+2	relay
+2	relive
+2	remorse
+2	riddance
+2	rigged
+2	righteous
+2	scent
+2	scrap
+2	seizure
+2	shortage
+2	shortcut
+2	sinful
+2	slack
+2	slain
+2	sleeve
+2	slippery
+2	smelly
+2	smuggle
+2	snail
+2	socket
+2	souvenir
+2	spark
+2	sparkle
+2	spear
+2	speck
+2	speechless
+2	spotlight
+2	stain
+2	stash
+2	steer
+2	sterile
+2	stitches
+2	straw
+2	strengthen
+2	strife
+2	stroll
+2	suitable
+2	summon
+2	surplus
+2	swift
+2	swipe
+2	symptom
+2	tacky
+2	thankful
+2	thirst
+2	threshold
+2	thrive
+2	thrust
+2	thud
+2	timber
+2	toll
+2	treason
+2	trot
+2	unaware
+2	unforgivable
+2	unlucky
+2	unreasonable
+2	vanity
+2	venture
+2	verse
+2	vicinity
+2	wander
+2	wiggle
+2	wreckage
+3	abrupt
+3	afoot
+3	aggravate
+3	amiss
+3	antsy
+3	assert
+3	atrocious
+3	attire
+3	baggy
+3	belligerent
+3	benign
+3	biased
+3	bitterness
+3	blip
+3	bloodthirsty
+3	bottomless
+3	brainless
+3	brainy
+3	breathless
+3	bribery
+3	brighten
+3	brim
+3	brittle
+3	bulge
+3	callous
+3	cater
+3	chewy
+3	clink
+3	compel
+3	confine
+3	countenance
+3	covet
+3	crept
+3	cuss
+3	cynic
+3	dainty
+3	defenseless
+3	destitute
+3	deviate
+3	devout
+3	discourage
+3	dishonor
+3	distrust
+3	divulge
+3	dorky
+3	dubious
+3	ecstatic
+3	edible
+3	eject
+3	enroll
+3	eviction
+3	excel
+3	exonerate
+3	expel
+3	expendable
+3	extinguish
+3	fearsome
+3	feisty
+3	firsthand
+3	flabby
+3	flimsy
+3	foresee
+3	fraught
+3	frightful
+3	frigid
+3	gist
+3	glee
+3	glib
+3	grit
+3	grope
+3	grouchy
+3	gush
+3	haze
+3	heartfelt
+3	heirloom
+3	hiccups
+3	hindsight
+3	homage
+3	illustrate
+3	immaculate
+3	impatience
+3	impertinent
+3	implicate
+3	impractical
+3	impressionable
+3	impudent
+3	incorrigible
+3	indiscretion
+3	indispensable
+3	inexcusable
+3	infernal
+3	insidious
+3	intolerable
+3	irreparable
+3	jest
+3	klutz
+3	lavish
+3	ledger
+3	lewd
+3	lifeline
+3	lingo
+3	mishap
+3	misread
+3	mock
+3	momentary
+3	mound
+3	mundane
+3	nostril
+3	noticeable
+3	offhand
+3	ominous
+3	outward
+3	ovation
+3	owing
+3	parcel
+3	pasture
+3	perpetual
+3	persistence
+3	plough
+3	poise
+3	pout
+3	preferable
+3	prerogative
+3	presentable
+3	pristine
+3	privy
+3	prodigal
+3	prodigy
+3	prose
+3	provocation
+3	prying
+3	quicksand
+3	quirky
+3	racy
+3	rectify
+3	reiterate
+3	remnants
+3	reside
+3	retaliation
+3	retract
+3	reverence
+3	revolt
+3	riled
+3	rustic
+3	safeguard
+3	savvy
+3	scold
+3	scorn
+3	scrutiny
+3	seniority
+3	servitude
+3	shakedown
+3	shoddy
+3	shrewd
+3	skim
+3	sleet
+3	smirk
+3	smog
+3	splendor
+3	spur
+3	startle
+3	stricken
+3	swill
+3	tardy
+3	tedious
+3	tiptoe
+3	travesty
+3	trendy
+3	twig
+3	tycoon
+3	ulterior
+3	unholy
+3	unkind
+3	unlawful
+3	unmistakable
+3	unspoken
+3	unwind
+3	upfront
+3	vendetta
+3	versatile
+3	vigorous
+3	wanton
+3	wary
+3	widen
+3	wring
+3	yawn

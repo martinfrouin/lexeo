@@ -8,6 +8,7 @@ struct ReviewRequest: Identifiable {
 
 struct HomeView: View {
     @Query(sort: \Word.createdAt, order: .reverse) private var words: [Word]
+    @Query private var sessions: [PracticeSession]
     @AppStorage("language") private var language: Language = .fr
     @State private var newWord = ""
     @State private var review: ReviewRequest?
@@ -18,6 +19,7 @@ struct HomeView: View {
 
     private var active: [Word] { words.filter { !$0.mastered } }
     private var mastered: [Word] { words.filter(\.mastered) }
+    private var streak: Int { PracticeSession.streak(sessions) }
     private var dueCount: Int { active.filter { $0.due <= .now || $0.pendingAnswer != nil }.count }
 
     var body: some View {
@@ -37,18 +39,27 @@ struct HomeView: View {
                             .submitLabel(.done)
                             .onSubmit(add)
                     }
-                    Button {
-                        showPractice = true
-                    } label: {
-                        Label("S'entraîner sur des mots au hasard", systemImage: "shuffle")
-                    }
                     if dueCount > 0 {
                         Button {
                             review = ReviewRequest(firstWordID: nil)
                         } label: {
-                            Label("Réviser · \(dueCount) mot\(dueCount > 1 ? "s" : "")", systemImage: "brain.head.profile")
-                                .font(.headline)
+                            ActionRow(
+                                title: "Réviser",
+                                subtitle: "\(dueCount) mot\(dueCount > 1 ? "s" : "") à revoir",
+                                systemImage: "brain.head.profile",
+                                color: .accentColor
+                            )
                         }
+                    }
+                    Button {
+                        showPractice = true
+                    } label: {
+                        ActionRow(
+                            title: "S'entraîner",
+                            subtitle: streak > 0 ? "🔥 \(streak) jour\(streak > 1 ? "s" : "") d'affilée" : "Des mots au hasard",
+                            systemImage: "shuffle",
+                            color: .orange
+                        )
                     }
                 }
 
@@ -66,10 +77,20 @@ struct HomeView: View {
                 }
             }
             .scrollDismissesKeyboard(.immediately)
-            .navigationTitle("Lexeo")
+            .contentMargins(.top, 8, for: .scrollContent)
+            .navigationBarTitleDisplayMode(.inline)
             .navigationDestination(for: Word.self) { WordDetailView(word: $0) }
             .toolbar {
-                Button("Réglages", systemImage: "gearshape") { showSettings = true }
+                ToolbarItem(placement: .topBarLeading) {
+                    Text("Lexeo")
+                        .font(.system(size: 26, weight: .black, design: .serif))
+                        .foregroundStyle(Color.accentColor)
+                        .fixedSize()
+                }
+                .sharedBackgroundVisibility(.hidden)
+                ToolbarItem(placement: .primaryAction) {
+                    Button("Réglages", systemImage: "gearshape") { showSettings = true }
+                }
             }
             .sheet(isPresented: $showSettings) { SettingsView() }
             .fullScreenCover(isPresented: $showPractice) { PracticeView() }
@@ -103,6 +124,31 @@ struct HomeView: View {
         for index in offsets { Store.context.delete(list[index]) }
         try? Store.context.save()
         NotificationService.reschedule()
+    }
+}
+
+private struct ActionRow: View {
+    let title: String
+    let subtitle: String
+    let systemImage: String
+    let color: Color
+
+    var body: some View {
+        HStack(spacing: 12) {
+            Image(systemName: systemImage)
+                .font(.body.weight(.semibold))
+                .foregroundStyle(.white)
+                .frame(width: 32, height: 32)
+                .background(color.gradient, in: .rect(cornerRadius: 8))
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title).font(.headline).foregroundStyle(Color.primary)
+                Text(subtitle).font(.subheadline).foregroundStyle(Color.secondary)
+            }
+            Spacer()
+            Image(systemName: "chevron.right")
+                .font(.footnote.weight(.semibold))
+                .foregroundStyle(Color(.tertiaryLabel))
+        }
     }
 }
 

@@ -104,3 +104,58 @@ final class ReviewEntry {
 
     var grade: Grade { Grade(rawValue: gradeRaw) ?? .wrong }
 }
+
+@Model
+final class PracticeSession {
+    var date: Date
+    var languageRaw: String
+    var level: Int
+    var length: Int
+    var score: Double
+    @Relationship(deleteRule: .cascade, inverse: \PracticeResult.session)
+    var results: [PracticeResult] = []
+
+    init(date: Date = .now, language: Language, level: Int, length: Int, score: Double) {
+        self.date = date
+        languageRaw = language.rawValue
+        self.level = level
+        self.length = length
+        self.score = score
+    }
+
+    var language: Language { Language(rawValue: languageRaw) ?? .fr }
+    var orderedResults: [PracticeResult] { results.sorted { $0.order < $1.order } }
+
+    static func streak(_ sessions: [PracticeSession], now: Date = .now) -> Int {
+        let calendar = Calendar.current
+        let days = Set(sessions.map { calendar.startOfDay(for: $0.date) })
+        var day = calendar.startOfDay(for: now)
+        if !days.contains(day) { day = calendar.date(byAdding: .day, value: -1, to: day)! }
+        var count = 0
+        while days.contains(day) {
+            count += 1
+            day = calendar.date(byAdding: .day, value: -1, to: day)!
+        }
+        return count
+    }
+}
+
+@Model
+final class PracticeResult {
+    var order: Int
+    var text: String
+    var definition: String
+    var example: String
+    var gradeRaw: String?
+    var session: PracticeSession?
+
+    init(order: Int, word: Word, grade: Grade?) {
+        self.order = order
+        text = word.text
+        definition = word.definition
+        example = word.example
+        gradeRaw = grade?.rawValue
+    }
+
+    var grade: Grade? { gradeRaw.flatMap { Grade(rawValue: $0) } }
+}

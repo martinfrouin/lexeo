@@ -5,7 +5,7 @@ import SwiftData
 enum Store {
     static let container: ModelContainer = {
         do {
-            return try ModelContainer(for: Word.self, ReviewEntry.self)
+            return try ModelContainer(for: Word.self, ReviewEntry.self, PracticeSession.self, PracticeResult.self)
         } catch {
             fatalError("Unable to open the store: \(error)")
         }
@@ -63,6 +63,16 @@ enum Store {
 
     static func add(_ word: Word) {
         context.insert(word)
+        try? context.save()
+        NotificationService.reschedule()
+    }
+
+    static func practiceSessions() -> [PracticeSession] {
+        (try? context.fetch(FetchDescriptor<PracticeSession>(sortBy: [SortDescriptor(\.date, order: .reverse)]))) ?? []
+    }
+
+    static func savePractice(_ session: PracticeSession) {
+        context.insert(session)
         try? context.save()
         NotificationService.reschedule()
     }

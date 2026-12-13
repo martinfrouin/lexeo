@@ -58,6 +58,27 @@ enum NotificationService {
             let body = due.count > 1 ? "Appuie longuement pour répondre · \(due.count) mots à réviser" : "Appuie longuement pour répondre"
             center.add(UNNotificationRequest(identifier: "review-\(offset)", content: question(for: word, body: body), trigger: trigger))
         }
+        schedulePracticeReminder(now: now)
+    }
+
+    private static func schedulePracticeReminder(now: Date) {
+        let sessions = Store.practiceSessions()
+        guard let last = sessions.first,
+              let slot = Calendar.current.date(byAdding: .day, value: 1, to: last.date),
+              slot > now
+        else { return }
+        let streak = PracticeSession.streak(sessions, now: last.date)
+        let content = UNMutableNotificationContent()
+        content.title = "Un petit entraînement ?"
+        content.body = streak > 1
+            ? "🔥 \(streak) jours d'affilée, entraîne-toi aujourd'hui pour garder ta série."
+            : "Quelques mots au hasard pour continuer sur ta lancée."
+        content.sound = .default
+        let trigger = UNCalendarNotificationTrigger(
+            dateMatching: Calendar.current.dateComponents([.year, .month, .day, .hour, .minute], from: slot),
+            repeats: false
+        )
+        center.add(UNNotificationRequest(identifier: "practice", content: content, trigger: trigger))
     }
 
     private static func prompt(for word: Word) -> String {

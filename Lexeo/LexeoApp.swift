@@ -11,6 +11,7 @@ struct LexeoApp: App {
         WindowGroup {
             HomeView()
                 .background(KeyboardDismissal())
+                .tint(Color("AccentColor"))
                 .task { await NotificationService.requestAuthorization() }
         }
         .modelContainer(Store.container)
