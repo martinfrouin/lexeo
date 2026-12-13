@@ -32,7 +32,7 @@ struct HomeView: View {
                         }
                         .pickerStyle(.segmented)
                         .frame(width: 90)
-                        TextField("Un mot croisé…", text: $newWord)
+                        TextField(language == .fr ? "Un mot à définir…" : "Un mot anglais à traduire…", text: $newWord)
                             .focused($addFocused)
                             .textInputAutocapitalization(.never)
                             .autocorrectionDisabled()
