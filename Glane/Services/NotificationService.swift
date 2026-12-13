@@ -55,14 +55,21 @@ enum NotificationService {
                 dateMatching: calendar.dateComponents([.year, .month, .day, .hour, .minute], from: slot),
                 repeats: false
             )
-            let body = due.count > 1 ? "Réponds avec ta définition · \(due.count) mots à réviser" : "Réponds avec ta définition"
+            let body = due.count > 1 ? "Appuie longuement pour répondre · \(due.count) mots à réviser" : "Appuie longuement pour répondre"
             center.add(UNNotificationRequest(identifier: "review-\(offset)", content: question(for: word, body: body), trigger: trigger))
+        }
+    }
+
+    private static func prompt(for word: Word) -> String {
+        switch word.language {
+        case .fr: "Que veut dire « \(word.text) » ?"
+        case .en: "Comment traduire « \(word.text) » ?"
         }
     }
 
     private static func question(for word: Word, body: String) -> UNMutableNotificationContent {
         let content = UNMutableNotificationContent()
-        content.title = "\(word.text) ?"
+        content.title = prompt(for: word)
         content.body = body
         content.sound = .default
         content.categoryIdentifier = reviewCategory
@@ -106,7 +113,7 @@ enum NotificationService {
         content.title = "\(evaluation.grade.emoji) \(evaluation.grade.label) · \(word.text)"
         var lines = [evaluation.explanation]
         if !word.definition.isEmpty { lines.append(word.definition) }
-        if let next { lines.append("Suivant : \(next.text) ?") }
+        if let next { lines.append("Suivant : \(prompt(for: next))") }
         content.body = lines.joined(separator: "\n")
         content.sound = .default
         center.add(UNNotificationRequest(identifier: UUID().uuidString, content: content, trigger: nil))
