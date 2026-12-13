@@ -3,7 +3,7 @@ import SwiftUI
 import UserNotifications
 
 @main
-struct GlaneApp: App {
+struct LexeoApp: App {
     @UIApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @Environment(\.scenePhase) private var scenePhase
 

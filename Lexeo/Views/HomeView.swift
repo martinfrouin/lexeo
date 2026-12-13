@@ -66,7 +66,7 @@ struct HomeView: View {
                 }
             }
             .scrollDismissesKeyboard(.immediately)
-            .navigationTitle("Glane")
+            .navigationTitle("Lexeo")
             .navigationDestination(for: Word.self) { WordDetailView(word: $0) }
             .toolbar {
                 Button("Réglages", systemImage: "gearshape") { showSettings = true }

@@ -2,7 +2,7 @@ import AppIntents
 
 struct AddWordIntent: AppIntent {
     static let title: LocalizedStringResource = "Ajouter un mot"
-    static let description = IntentDescription("Ajoute un mot à apprendre dans Glane.")
+    static let description = IntentDescription("Ajoute un mot à apprendre dans Lexeo.")
 
     @Parameter(title: "Mot", requestValueDialog: "Quel mot ?")
     var word: String
@@ -19,7 +19,7 @@ struct AddWordIntent: AppIntent {
     }
 }
 
-struct GlaneShortcuts: AppShortcutsProvider {
+struct LexeoShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: AddWordIntent(),

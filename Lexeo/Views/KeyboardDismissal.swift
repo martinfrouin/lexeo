@@ -6,7 +6,7 @@ struct KeyboardDismissal: UIViewRepresentable {
     func updateUIView(_ view: InstallerView, context: Context) {}
 
     final class InstallerView: UIView, UIGestureRecognizerDelegate {
-        private static let name = "glane.keyboardDismissal"
+        private static let name = "lexeo.keyboardDismissal"
 
         override func didMoveToWindow() {
             super.didMoveToWindow()

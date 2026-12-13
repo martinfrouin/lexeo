@@ -1,4 +1,4 @@
-name: Glane
+name: Lexeo
 options:
   bundleIdPrefix: com.martinfrouin
   deploymentTarget:
@@ -9,28 +9,29 @@ packages:
     url: https://github.com/open-spaced-repetition/swift-fsrs
     from: 6.0.0
 targets:
-  Glane:
+  Lexeo:
     type: application
     platform: iOS
-    sources: [Glane]
+    sources: [Lexeo]
     dependencies:
       - package: FSRS
     info:
-      path: Glane/Info.plist
+      path: Lexeo/Info.plist
       properties:
-        CFBundleDisplayName: Glane
+        CFBundleDisplayName: Lexeo
         CFBundleDevelopmentRegion: fr
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         UILaunchScreen: {}
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
-        NSMicrophoneUsageDescription: Glane utilise le micro pour que tu dictes tes définitions.
-        NSSpeechRecognitionUsageDescription: Glane transcrit ta dictée en texte pour valider ta définition.
+        NSMicrophoneUsageDescription: Lexeo utilise le micro pour que tu dictes tes définitions.
+        NSSpeechRecognitionUsageDescription: Lexeo transcrit ta dictée en texte pour valider ta définition.
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.martinfrouin.glane
+        PRODUCT_BUNDLE_IDENTIFIER: com.martinfrouin.lexeo
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         CODE_SIGN_STYLE: Automatic
         DEVELOPMENT_TEAM: K35VKJX55R
         MARKETING_VERSION: "0.1"

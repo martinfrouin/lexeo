@@ -5,7 +5,7 @@
 	<key>CFBundleDevelopmentRegion</key>
 	<string>fr</string>
 	<key>CFBundleDisplayName</key>
-	<string>Glane</string>
+	<string>Lexeo</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -21,9 +21,9 @@
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Glane utilise le micro pour que tu dictes tes définitions.</string>
+	<string>Lexeo utilise le micro pour que tu dictes tes définitions.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>Glane transcrit ta dictée en texte pour valider ta définition.</string>
+	<string>Lexeo transcrit ta dictée en texte pour valider ta définition.</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UISupportedInterfaceOrientations</key>

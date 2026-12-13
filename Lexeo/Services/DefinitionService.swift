@@ -41,7 +41,7 @@ enum DefinitionService {
         ]
         guard let url = components.url else { return nil }
         var request = URLRequest(url: url)
-        request.setValue("Glane/0.1 (iOS)", forHTTPHeaderField: "User-Agent")
+        request.setValue("Lexeo/0.1 (iOS)", forHTTPHeaderField: "User-Agent")
         guard let (data, response) = try? await URLSession.shared.data(for: request),
               (response as? HTTPURLResponse)?.statusCode == 200 else { return nil }
         return try? JSONDecoder().decode(Response.self, from: data).parse?.wikitext
